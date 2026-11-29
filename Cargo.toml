@@ -1,0 +1,14 @@
+[package]
+name = "sigmaos-shiny"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS Shiny interactive web app runtime"
+
+[lib]
+name = "sigmaos_shiny"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-shiny"
+path = "src/main.rs"

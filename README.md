@@ -13,3 +13,12 @@ Shiny interactive R/Python web app runtime for SigmaOS
 - Structured error handling via `thiserror`
 - Deterministic Arrange-Act-Assert unit tests
 - Environment-variable configuration only (no hardcoded credentials)
+
+## Commands
+
+```sh
+sigmaos-shiny info                        runtime/binding detection
+sigmaos-shiny env                         environment exports
+sigmaos-shiny run <script.py> [args...]   run a script with the runtime
+sigmaos-shiny check <module>              check a Python module import
+```

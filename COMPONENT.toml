@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-shiny"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "Shiny interactive web app runtime"
+
+[contract]
+provides = ["shiny"]
+depends_on = ["SigmaOS-system"]
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test --offline"
