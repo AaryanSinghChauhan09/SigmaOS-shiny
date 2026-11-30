@@ -73,4 +73,45 @@ mod tests {
         // Assert
         assert!(!env.is_empty());
     }
+
+    #[test]
+    fn test_env_exports_contains_shiny_host_aaa() {
+        // Arrange
+        let rt = ShinyRuntime::default();
+        // Act
+        let env = rt.env_exports();
+        // Assert
+        assert!(env.iter().any(|(k, _)| k == "SHINY_HOST"));
+    }
+
+    #[test]
+    fn test_render_env_line_count_matches_exports_aaa() {
+        // Arrange
+        let rt = ShinyRuntime::default();
+        // Act
+        let out = rt.render_env();
+        // Assert
+        assert_eq!(out.lines().count(), rt.env_exports().len());
+        assert!(out.contains("SHINY_HOST=127.0.0.1"));
+    }
+
+    #[test]
+    fn test_default_runtime_not_usable_aaa() {
+        // Arrange
+        let rt = ShinyRuntime::default();
+        // Act / Assert
+        assert!(!rt.is_usable());
+    }
+
+    #[test]
+    fn test_runtime_clone_equality_and_usable_aaa() {
+        // Arrange
+        let a = ShinyRuntime { runtime_present: true, bindings: vec!["binding".into()] };
+        // Act
+        let b = a.clone();
+        // Assert
+        assert_eq!(a, b);
+        assert!(a.is_usable());
+    }
+
 }
