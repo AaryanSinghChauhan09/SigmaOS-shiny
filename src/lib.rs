@@ -18,9 +18,10 @@ impl ShinyRuntime {
 
     /// Environment exports for SigmaOS sessions.
     pub fn env_exports(&self) -> Vec<(String, String)> {
-        let mut out = Vec::new();
-        out.push(("SHINY_HOST".to_string(), "127.0.0.1".to_string()));
-        out.push(("SHINY_PORT".to_string(), "3838".to_string()));
+        let out = vec![
+            ("SHINY_HOST".to_string(), "127.0.0.1".to_string()),
+            ("SHINY_PORT".to_string(), "3838".to_string()),
+        ];
         out
     }
 
