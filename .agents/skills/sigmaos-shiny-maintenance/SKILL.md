@@ -1,6 +1,6 @@
 ---
 name: sigmaos-shiny-maintenance
-description: Maintain SigmaOS-shiny (system): Shiny interactive web app runtime
+description: "Maintain SigmaOS-shiny (system): Shiny interactive web app runtime"
 ---
 
 # SigmaOS-shiny Maintenance & Parity Skill
