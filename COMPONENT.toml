@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Shiny interactive web app runtime"
+license = "GPL-3.0-or-later"
 
 [contract]
 provides = ["shiny"]
